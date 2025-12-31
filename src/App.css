@@ -1,38 +1,75 @@
-.App {
-  text-align: center;
+@charset 'utf-8';
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+button{
+  border: none;
+  background: #ccc;
+  outline: none;
+  border-radius: 0.3rem;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  cursor: pointer;
+  &:hover{
+    background-color: #444;
+    color: #fff;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+input{
+  border: none;
+  outline: none ;
+  background: #fff;
+  box-shadow: 1px 1px 10px #ddd;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1rem;
+  margin-right: 1rem;
+}
+select{
+  border: none;
+  outline: none;
+  border-radius: 0.5rem;
+  box-shadow: 1px 1px 10px #ddd;
+  background: #fff;
+  padding: 0.5rem 1rem;
+}
+
+
+/* parking-grid */
+.parking-grid{
+  display: grid;
+  grid-template-columns: repeat(5, 100px);
+  gap: 1rem;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  align-items: center;
+  .spot-card{
+    width: 110px;
+    height: 100px;
+    border: 1px solid #222;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 0.5rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .spot-card.resident {
+    background-color: rgb(196, 224, 196);
   }
+  .spot-card.public {
+    background-color: rgb(188, 220, 255);
+  }
+  .spot-card.carnum {
+    background-color: rgb(250, 160, 160);
+  }
+}
+.controller{
+    width: 90%;
+    margin: 1rem auto;
+    padding: 1rem;
+    border: 1px solid #222;
+    border-radius: 1rem;
+    background-color: #eee;
 }
